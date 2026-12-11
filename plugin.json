@@ -1,15 +1,15 @@
-{
-  "metadata": {
-    "name": "Ổ Truyện Full",
-    "author": "vBook",
+[
+  {
+    "name": "OTruyenFull",
+    "author": "hamituot96-cell",
     "version": 1,
     "source": "https://otruyenfull.com",
-    "regexp": "(www\\.)?otruyenfull\\.com/(truyen|doc-truyen)/[^/?#]+/?(\\?[^#]*)?(#.*)?$",
-    "description": "Đọc truyện trên trang Ổ Truyện Full",
-    "locale": "vi_VN",
+    "icon": "https://raw.githubusercontent.com/hamituot96-cell/Otruyenfull/main/icon.png",
+    "description": "Nguon truyen tu otruyenfull.com",
     "type": "novel",
-    "language": "javascript"
-  },
+    "download": "https://raw.githubusercontent.com/hamituot96-cell/Otruyenfull/main/plugin.json"
+  }
+]
   "script": {
     "home": "home.js",
     "genre": "genre.js",
